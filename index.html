@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090b24">
+<title>For Mumma ✦ A little universe of love</title>
+<style>
+:root{--night:#080a20;--deep:#101638;--lav:#c9b8ff;--pink:#ffb8d2;--gold:#ffe6ad;--white:#fff8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#28245c 0%,#101632 38%,#07091d 78%);color:var(--white);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(1px 1px at 10% 20%,#fff 99%,transparent),radial-gradient(1px 1px at 80% 10%,#fff 99%,transparent),radial-gradient(2px 2px at 55% 35%,#fff 99%,transparent),radial-gradient(1px 1px at 30% 70%,#fff 99%,transparent),radial-gradient(1px 1px at 90% 80%,#fff 99%,transparent),radial-gradient(1px 1px at 65% 90%,#fff 99%,transparent);background-size:320px 300px;z-index:-1}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.6;animation:twinkle 3s infinite ease-in-out alternate}@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:center;gap:clamp(12px,4vw,38px);padding:16px 10px;background:linear-gradient(#090b24dd,transparent);backdrop-filter:blur(5px)}nav a{color:#e9ddff;text-decoration:none;font:11px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}nav a:hover{color:var(--gold)}
+section{position:relative;z-index:1;min-height:90vh;padding:110px 22px 80px;display:flex;align-items:center;justify-content:center;text-align:center}.wrap{width:min(850px,100%);margin:auto}.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--lav)}h1,h2{font-weight:normal;margin:18px 0}h1{font-size:clamp(48px,10vw,100px);line-height:.98;text-shadow:0 0 35px #bca5ff66}h2{font-size:clamp(34px,6vw,58px)}p{font-size:clamp(16px,2.4vw,19px);line-height:1.8;color:#e3ddf5}.muted{color:#b9b2d6}.moon{width:130px;height:130px;margin:0 auto 30px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff9dc,#f6d9ad 45%,#a98dcf 78%);box-shadow:0 0 50px #d9c2ff88,0 0 120px #9d8cff33;position:relative}.moon:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;background:#171a42;left:36px;top:-12px}
+button,.button{border:1px solid #d9c8ff88;background:#ffffff12;color:var(--white);padding:14px 22px;border-radius:999px;cursor:pointer;font:12px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;transition:.25s;text-decoration:none;display:inline-block;margin:8px}button:hover,.button:hover{background:#d7c4ff25;transform:translateY(-2px);box-shadow:0 0 25px #c7b4ff33}.glow{color:var(--gold)}
+.panel{background:linear-gradient(135deg,#ffffff12,#ffffff06);border:1px solid #ffffff22;border-radius:24px;padding:clamp(22px,5vw,42px);box-shadow:0 20px 80px #0003;backdrop-filter:blur(8px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:30px}.reason{padding:22px;border:1px solid #d8c9ff30;border-radius:18px;background:#ffffff09;text-align:left;min-height:125px}.reason b{display:block;color:var(--gold);font-weight:normal;font-size:22px;margin-bottom:10px}.reason span{color:#e4def4;line-height:1.6;font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:28px}.photo{border:1px dashed #cdbdff77;border-radius:18px;min-height:230px;overflow:hidden;background:#ffffff0a;display:flex;align-items:center;justify-content:center;position:relative}.photo img{width:100%;height:100%;min-height:230px;object-fit:cover;position:absolute;inset:0}.photo .placeholder{padding:20px;color:#d8c9f6;font:12px Arial,sans-serif;letter-spacing:1px;line-height:1.8}.photo small{display:block;color:#a9a1c9}
+.letter{font-size:18px;line-height:2;text-align:left;white-space:pre-line}.secret{display:none;margin:25px auto 0;max-width:560px;color:#ffe6c2;font-size:19px;line-height:1.8}.heart{color:#ffb8d2}.footer{padding:35px 15px 55px;text-align:center;color:#a9a1c9;font:11px Arial,sans-serif;letter-spacing:2px}
+#musicNote{font:11px Arial,sans-serif;color:#b9b2d6;margin-top:12px}
+@media(max-width:520px){nav{gap:13px}nav a{font-size:9px;letter-spacing:1px}section{min-height:85vh;padding-top:100px}.moon{width:105px;height:105px}.moon:after{width:100px;height:100px;left:30px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<nav><a href="#home">Home</a><a href="#reasons">Reasons</a><a href="#memories">Memories</a><a href="#letter">Letter</a></nav>
+
+<section id="home"><div class="wrap">
+<div class="moon"></div><div class="eyebrow">A little universe, made just for you</div>
+<h1>Happy Birthday,<br><span class="glow">Mumma</span></h1>
+<p>Out of all the stars in this endless universe,<br>I'm happiest that my world found you.</p>
+<button onclick="document.querySelector('#reasons').scrollIntoView({behavior:'smooth'})">Open your little universe ✦</button>
+<div id="musicNote">A tiny birthday world, made with love. Turn your sound on if you play your own song.</div>
+</div></section>
+
+<section id="reasons"><div class="wrap"><div class="eyebrow">A few things I hope you never forget</div><h2>Why you're my favourite person</h2><p class="muted">Tap a card. There's a little thought waiting inside.</p>
+<div class="grid">
+<div class="reason" onclick="reveal(this,'Because you are so ridiculously adorable, even when you are doing absolutely nothing.')"><b>01 ✧</b><span>You're so adorable...</span></div>
+<div class="reason" onclick="reveal(this,'Because I am genuinely, hopelessly obsessed with you — your smile, your voice, your little ways, all of it.')"><b>02 ☾</b><span>I'm obsessed with you...</span></div>
+<div class="reason" onclick="reveal(this,'Because somehow, even when you are angry, you become even cuter. I know, I know — don't get mad at me for saying it.')"><b>03 ♡</b><span>Even cuter when you're angry...</span></div>
+<div class="reason" onclick="reveal(this,'Because your adorable little expressions live rent-free in my head.')"><b>04 ✦</b><span>Your little expressions...</span></div>
+<div class="reason" onclick="reveal(this,'Because distance has never made me less fond of you. If anything, it gives me a thousand more reasons to miss you.')"><b>05 ☄</b><span>Even from far away...</span></div>
+<div class="reason" onclick="reveal(this,'Because out of all the people in this universe, you are still my favourite person to annoy, adore and choose.')"><b>06 ∞</b><span>My favourite human...</span></div>
+</div></div></section>
+
+<section id="memories"><div class="wrap"><div class="eyebrow">Our little collection of forever</div><h2>Moments I keep close</h2><p class="muted">Five of our favourite moments, saved in one little corner of the universe.</p>
+<div class="gallery">
+<div class="photo"><img src="photos/photo1.webp" alt="A sunset moment together"><div class="placeholder">✧ OUR SUNSET</div></div>
+<div class="photo"><img src="photos/photo2.webp" alt="A playful moment together"><div class="placeholder">☾ OUR LITTLE CHAOS</div></div>
+<div class="photo"><img src="photos/photo3.webp" alt="A sweet close-up moment"><div class="placeholder">♡ JUST US</div></div>
+<div class="photo"><img src="photos/photo4.webp" alt="A cozy moment together"><div class="placeholder">✦ THE COMFORT OF YOU</div></div>
+<div class="photo"><img src="photos/photo5.webp" alt="A candid moment together"><div class="placeholder">∞ MORE MEMORIES TO COME</div></div>
+</div><p class="muted" style="font-size:14px">Five little memories. A whole lifetime still waiting.</p>
+</div></section>
+
+<section id="letter"><div class="wrap"><div class="eyebrow">A message from my heart to yours</div><h2>For you, Mumma <span class="heart">♡</span></h2>
+<div class="panel"><div class="letter">Happy birthday, my favourite human.
+
+I wish I could be right there today — to see your smile, make you laugh, and remind you in person how loved you are.
+
+Until that day, I hope this little corner of the universe makes you feel even a fraction of the happiness you bring into my life.
+
+May this new year be gentle with you. May it bring you reasons to smile, dreams that come true, and moments that make your heart feel full.
+
+And whenever the distance feels a little too big, look up at the same sky. Somewhere beneath it, there's someone cheering for you, missing you, and choosing you — always.
+
+Happy birthday, Mumma. I'm so lucky that it's you.
+
+<span class="heart">With all my love,</span>
+Your person ♡</div></div>
+<button onclick="showSecret()">One last little secret ✦</button>
+<div class="secret" id="secret">If I could make one birthday wish of my own, it would be to be there for the next one — and all the ones after that.<br><br><span style="font-size:clamp(24px,5vw,34px);color:#ffb8d2">Naman loves you mumma 🥹💗</span> <span class="heart">♡</span></div>
+</div></section>
+<div class="footer">MADE UNDER THE SAME SKY · JUST FOR MUMMA ✦</div>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<95;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';s.style.animationDuration=(2+Math.random()*4)+'s';stars.appendChild(s)}
+function reveal(card,message){card.querySelector('span').textContent=message;card.querySelector('span').style.color='#ffe6ad';}
+function showSecret(){const s=document.getElementById('secret');s.style.display='block';s.scrollIntoView({behavior:'smooth',block:'center'});}
+</script>
+</body>
+</html>
